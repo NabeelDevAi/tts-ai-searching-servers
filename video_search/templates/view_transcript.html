@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Transcript</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="container mt-5">
+  <h2>Transcript for Video</h2>
+  <p><strong>URL:</strong> <a href="{{ video.url }}" target="_blank">{{ video.url }}</a></p>
+
+  <div class="mt-4">
+    {% for segment in video.segments.all %}
+      <p><strong>[{{ segment.start|floatformat:1 }}s]</strong> {{ segment.text }}</p>
+    {% endfor %}
+  </div>
+</body>
+</html>

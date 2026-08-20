@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dawat-e-Islami AI Server</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #f8f9fa, #ffffff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .background-pattern {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("https://media.assettype.com/deccanherald%2Fimport%2Fsites%2Fdh%2Ffiles%2Farticleimages%2F2022%2F07%2F01%2Fpti07012022000216b-1-1123043-1656687362.jpg?w=undefined&auto=format%2Ccompress&fit=max"); /* Use subtle pattern */
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        filter: blur(5px);
+        opacity: 0.5;
+        z-index: 1;
+      }
+
+      .content {
+        z-index: 2;
+        text-align: center;
+        background: linear-gradient(135deg, #ffffff, #f8f9fa);
+        padding: 3.5rem 2.5rem;
+        border-radius: 2rem;
+        box-shadow: 0 25px 40px rgba(40, 167, 69, 0.2);
+        width: fit-content;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      
+      .content:hover {
+        transform: translateY(-5px);
+        box-shadow: -1px 1px 60px 8px rgba(111, 202, 255, 0.7);
+      }
+      
+      .title {
+        font-size: 2.5rem;
+        color: #218838;
+        font-weight: 700;
+        margin-bottom: 0.75rem;
+        letter-spacing: 0.5px;
+      }
+      
+      .tagline {
+        font-size: 1.2rem;
+        color: #555;
+        margin-top: 0.5rem;
+        line-height: 1.6;
+        letter-spacing: 0.3px;
+      }
+
+      @media (max-width: 576px) {
+        .title {
+          font-size: 1.5rem;
+        }
+        .tagline {
+          font-size: 1rem;
+        }
+        .content {
+          padding: 2rem 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="background-pattern"></div>
+
+    <div class="content">
+      <h1 class="title">Welcome to the Dawat-e-Islami AI Server</h1>
+      <span class="tagline">Powered by Intelligent Automation</span>
+    </div>
+  </body>
+</html>

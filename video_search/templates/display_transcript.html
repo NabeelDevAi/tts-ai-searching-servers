@@ -1,0 +1,48 @@
+<h2>Original Video</h2>
+<video src="{{ video_url }}" controls width="600"></video>
+
+<hr>
+
+<h2>Actual Transcript</h2>
+<table border="1">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Start</th>
+      <th>End</th>
+      <th>Text</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for segment in segments %}
+    <tr>
+      <td>{{ forloop.counter }}</td>
+      <td>{{ segment.start|floatformat:2 }}s</td>
+      <td>{{ segment.end|floatformat:2 }}s</td>
+      <td>{{ segment.text }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<hr>
+
+<h2>OpenAI Summary</h2>
+<table border="1">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Timestamp</th>
+      <th>Summary</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for item in summary_list %}
+    <tr>
+      <td>{{ forloop.counter }}</td>
+      <td>{{ item.timestamp }}</td>
+      <td>{{ item.text }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>

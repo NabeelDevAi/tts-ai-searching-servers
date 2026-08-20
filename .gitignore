@@ -1,0 +1,56 @@
+# Django specific
+*.log
+*.pot
+*.pyc
+./__pycache__/
+db.sqlite3
+db.sqlite3-journal
+
+# If you're using PostgreSQL
+*.pgsql
+
+# If you're using MySQL
+*.sql
+
+# If you're using SQLite
+*.sqlite3
+
+# Virtual environments
+venv/
+env/
+env312/
+ENV/
+.venv/
+.pyenv/
+.env
+
+# Python specific
+*.py[cod]
+*$py.class
+*.pyo
+
+# Unit test / coverage reports
+.coverage
+*.cover
+*.py,cover
+htmlcov/
+.tox/
+.nox/
+.cache
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# macOS specific
+.DS_Store
+
+# Pycharm specific
+*.iml
+
+# Other system files
+Thumbs.db
+
+.codegpt
